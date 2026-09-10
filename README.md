@@ -1,8 +1,6 @@
 # Magistrate Title Services
-
 **Trust, Verified. Ownership, Secured.**
-
-Open-source real estate title infrastructure powered by blockchain, AI verification, and secure transaction workflows. Licensed under **AGPL-3.0+**.
+- HTML Mirror:  [https://roxanneardary.com/magistrate-title-services-specification/](https://roxanneardary.com/magistrate-title-services-specification/)  
 
 ---
 
@@ -32,6 +30,8 @@ The core platform provides the essential infrastructure required for secure real
 - Event-driven architecture
 - Compliance framework
 - Plugin management system
+
+---
 
 ## Core Modules
 
@@ -408,18 +408,6 @@ Please note the following:
 - Network-deployed versions of this software must also remain fully AGPL-3.0+ compliant, including exposure of source code modifications when applicable under the license.
 
 For full legal details, please refer to the AGPL-3.0+ license and the project's notice.md file.
-
----
-
-## Acknowledgments
-
-- Open-source community
-- Blockchain ecosystems
-- AI/ML research community
-
----
-
-Made with purpose by the Magistrate Title Services team  
 
 **Open Arsenal Hub**  
 [https://gitlab.com/Roxanne_Ardary/open-arsenal-specs](https://gitlab.com/Roxanne_Ardary/open-arsenal-specs)
